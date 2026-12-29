@@ -5,329 +5,1038 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#ffe5ef">
   <title>For Naorin Zahira Akeni ♡</title>
+
   <style>
     :root {
-      --pink: #f5a9c4; --deep: #b84e78; --rose: #ffe5ef;
-      --cream: #fff9f7; --ink: #684653; --muted: #987785;
+      --pink: #f5a9c4;
+      --deep: #b84e78;
+      --rose: #ffe5ef;
+      --cream: #fff9f7;
+      --ink: #684653;
+      --muted: #987785;
     }
+
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+
     body {
-      margin: 0; color: var(--ink); font-family: Georgia, "Times New Roman", serif;
-      background: radial-gradient(circle at 15% 10%, #fff 0 2px, transparent 3px),
-                  linear-gradient(145deg, #fff8fb, #ffe7f0 48%, #fff5f6);
-      background-size: 42px 42px, auto; overflow-x: hidden;
+      margin: 0;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at 15% 10%, #fff 0 2px, transparent 3px),
+        linear-gradient(145deg, #fff8fb, #ffe7f0 48%, #fff5f6);
+      background-size: 42px 42px, auto;
+      overflow-x: hidden;
     }
+
     button { font: inherit; }
-    .floaties { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 0; }
-    .floaties span { position: absolute; bottom: -30px; color: #e99ab6; opacity: .42; animation: floatUp linear infinite; }
-    @keyframes floatUp { to { transform: translateY(-110vh) rotate(30deg); opacity: 0; } }
-    .page { position: relative; z-index: 1; }
+
+    .floaties {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .floaties span {
+      position: absolute;
+      bottom: -30px;
+      color: #e99ab6;
+      opacity: .42;
+      animation: floatUp linear infinite;
+    }
+
+    @keyframes floatUp {
+      to {
+        transform: translateY(-110vh) rotate(30deg);
+        opacity: 0;
+      }
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+    }
+
     .hero {
-      min-height: 100svh; display: grid; place-items: center; text-align: center;
-      padding: 40px 22px; position: relative;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 40px 22px;
+      position: relative;
     }
+
     .hero-card {
-      max-width: 720px; width: 100%; padding: clamp(28px, 6vw, 64px) 24px;
-      border: 1px solid #fff; border-radius: 32px; background: rgba(255,255,255,.68);
-      box-shadow: 0 18px 70px rgba(184,78,120,.13); backdrop-filter: blur(10px);
+      max-width: 720px;
+      width: 100%;
+      padding: clamp(28px, 6vw, 64px) 24px;
+      border: 1px solid #fff;
+      border-radius: 32px;
+      background: rgba(255,255,255,.68);
+      box-shadow: 0 18px 70px rgba(184,78,120,.13);
+      backdrop-filter: blur(10px);
     }
-    .eyebrow { letter-spacing: .2em; text-transform: uppercase; color: var(--deep); font: 11px Arial,sans-serif; }
-    h1 { font-size: clamp(2.8rem, 9vw, 5.7rem); line-height: .98; margin: 22px 0 16px; color: #b6537b; font-weight: 500; }
-    .script { font-style: italic; color: #cf7899; }
-    .hero p { line-height: 1.8; color: var(--muted); max-width: 490px; margin: 0 auto 28px; }
+
+    .eyebrow {
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--deep);
+      font: 11px Arial,sans-serif;
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 9vw, 5.7rem);
+      line-height: .98;
+      margin: 22px 0 16px;
+      color: #b6537b;
+      font-weight: 500;
+    }
+
+    .script {
+      font-style: italic;
+      color: #cf7899;
+    }
+
+    .hero p {
+      line-height: 1.8;
+      color: var(--muted);
+      max-width: 490px;
+      margin: 0 auto 28px;
+    }
+
     .pill, .small-btn {
-      border: 0; border-radius: 999px; padding: 14px 23px; cursor: pointer;
-      background: linear-gradient(135deg, #e98eaf, #c85f89); color: white;
-      box-shadow: 0 8px 20px #d98aa844; transition: transform .2s, box-shadow .2s;
+      border: 0;
+      border-radius: 999px;
+      padding: 14px 23px;
+      cursor: pointer;
+      background: linear-gradient(135deg, #e98eaf, #c85f89);
+      color: white;
+      box-shadow: 0 8px 20px #d98aa844;
+      transition: transform .2s, box-shadow .2s;
     }
-    .pill:hover, .small-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 25px #d98aa866; }
-    .tiny { font: 11px Arial,sans-serif; color: #b18a99; margin-top: 18px; }
+
+    .pill:hover, .small-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px #d98aa866;
+    }
+
+    .tiny {
+      font: 11px Arial,sans-serif;
+      color: #b18a99;
+      margin-top: 18px;
+    }
+
     section { padding: 78px 20px; }
-    .section-inner { width: min(940px, 100%); margin: auto; }
-    .section-title { text-align: center; font-size: clamp(2rem, 6vw, 3.1rem); font-weight: 500; color: #b6537b; margin: 0 0 12px; }
-    .sub { text-align: center; color: var(--muted); line-height: 1.7; margin: 0 auto 34px; max-width: 600px; }
-    .note {
-      background: rgba(255,255,255,.78); border: 1px solid white; border-radius: 24px;
-      padding: clamp(24px, 5vw, 46px); box-shadow: 0 12px 40px #b84e7812;
-      line-height: 1.95; font-size: 1.08rem;
+
+    .section-inner {
+      width: min(940px, 100%);
+      margin: auto;
     }
-    .note p { margin: 0 0 16px; } .note p:last-child { margin-bottom: 0; }
-    .signature { text-align: right; color: #bd6387; font-style: italic; margin-top: 24px; }
-    .memory-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+
+    .section-title {
+      text-align: center;
+      font-size: clamp(2rem, 6vw, 3.1rem);
+      font-weight: 500;
+      color: #b6537b;
+      margin: 0 0 12px;
+    }
+
+    .sub {
+      text-align: center;
+      color: var(--muted);
+      line-height: 1.7;
+      margin: 0 auto 34px;
+      max-width: 600px;
+    }
+
+    .note {
+      background: rgba(255,255,255,.78);
+      border: 1px solid white;
+      border-radius: 24px;
+      padding: clamp(24px, 5vw, 46px);
+      box-shadow: 0 12px 40px #b84e7812;
+      line-height: 1.95;
+      font-size: 1.08rem;
+    }
+
+    .note p { margin: 0 0 16px; }
+    .note p:last-child { margin-bottom: 0; }
+
+    .signature {
+      text-align: right;
+      color: #bd6387;
+      font-style: italic;
+      margin-top: 24px;
+    }
+
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
     .memory {
-      background: white; padding: 10px 10px 18px; border-radius: 8px;
-      box-shadow: 0 10px 30px #a84c6d18; transform: rotate(var(--tilt));
+      background: white;
+      padding: 10px 10px 18px;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px #a84c6d18;
+      transform: rotate(var(--tilt));
       transition: transform .25s;
     }
-    .memory:hover { transform: rotate(0) translateY(-5px); }
-    .memory img { width: 100%; aspect-ratio: 4/4.5; object-fit: cover; display: block; background: #f9dce7; }
-    .memory p { text-align: center; margin: 13px 3px 0; color: #9c6178; font-size: .95rem; }
+
+    .memory:hover {
+      transform: rotate(0) translateY(-5px);
+    }
+
+    .memory img {
+      width: 100%;
+      aspect-ratio: 4/4.5;
+      object-fit: cover;
+      display: block;
+      background: #f9dce7;
+    }
+
+    .memory p {
+      text-align: center;
+      margin: 13px 3px 0;
+      color: #9c6178;
+      font-size: .95rem;
+    }
+
     .placeholder {
-      aspect-ratio: 4/4.5; display: grid; place-items: center; text-align: center;
-      padding: 15px; background: linear-gradient(145deg,#ffe4ee,#fff7f8); color: #bf7892;
-      font: 13px Arial,sans-serif; line-height: 1.6;
+      aspect-ratio: 4/4.5;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 15px;
+      background: linear-gradient(145deg,#ffe4ee,#fff7f8);
+      color: #bf7892;
+      font: 13px Arial,sans-serif;
+      line-height: 1.6;
     }
-    .reasons { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-    .reason { background: #fff; border: 1px solid #fff; border-radius: 18px; padding: 20px; line-height: 1.65; box-shadow: 0 8px 25px #b84e780d; }
-    .reason b { display: block; color: #bf5e83; margin-bottom: 5px; }
+
+    .reasons {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .reason {
+      background: #fff;
+      border: 1px solid #fff;
+      border-radius: 18px;
+      padding: 20px;
+      line-height: 1.65;
+      box-shadow: 0 8px 25px #b84e780d;
+    }
+
+    .reason b {
+      display: block;
+      color: #bf5e83;
+      margin-bottom: 5px;
+    }
+
+    /* SPOTIFY MUSIC */
+
+    .music-box {
+      width: min(440px, 100%);
+      margin: 25px auto 0;
+      padding: 20px;
+      background: rgba(255,255,255,.75);
+      border: 1px solid white;
+      border-radius: 22px;
+      box-shadow: 0 12px 35px #b84e7815;
+    }
+
+    .music-box p {
+      color: #b6537b;
+      font-style: italic;
+      margin: 0 0 14px;
+    }
+
+    .music-box iframe {
+      display: block;
+      border-radius: 16px;
+    }
+
+    .music-caption {
+      font: 12px Arial,sans-serif;
+      color: #b18a99 !important;
+      font-style: normal !important;
+      margin: 12px 0 0 !important;
+    }
+
     .final {
-      text-align: center; background: linear-gradient(150deg, #f9c7d9, #fbe9ef 60%, #fff8f7);
-      border-radius: 30px; padding: clamp(32px, 7vw, 65px) 24px;
+      text-align: center;
+      background: linear-gradient(150deg, #f9c7d9, #fbe9ef 60%, #fff8f7);
+      border-radius: 30px;
+      padding: clamp(32px, 7vw, 65px) 24px;
     }
-    .final h2 { font-size: clamp(2.2rem, 7vw, 4rem); color: #b6537b; font-weight: 500; margin: 12px 0; }
-    .heart { color: #d66b92; font-size: 1.7rem; animation: beat 1.4s ease-in-out infinite; display: inline-block; }
-    @keyframes beat { 50% { transform: scale(1.2); } }
-    footer { text-align: center; padding: 28px 15px 40px; color: #b28b99; font: 12px Arial,sans-serif; }
 
-    .quiz-wrap { width:min(720px,100%); margin:auto; }
-    .quiz-card { background:rgba(255,255,255,.86); border:1px solid #fff; border-radius:26px; padding:clamp(22px,5vw,38px); box-shadow:0 14px 40px #b84e7817; }
-    .quiz-progress { height:7px; background:#f8dce7; border-radius:99px; overflow:hidden; margin:14px 0 24px; }
-    .quiz-progress span { display:block; height:100%; width:0; background:linear-gradient(90deg,#efabc5,#bf6389); transition:width .3s; }
-    .quiz-question { color:#a94e75; font-size:clamp(1.35rem,4vw,1.8rem); line-height:1.35; margin:8px 0 20px; }
-    .quiz-options { display:grid; gap:10px; }
-    .quiz-option { width:100%; border:1px solid #f1cfdd; border-radius:15px; background:#fff9fb; color:#795365; text-align:left; padding:14px 16px; cursor:pointer; transition:.2s; }
-    .quiz-option:hover,.quiz-option.selected { background:#fce6ef; border-color:#d98aaa; transform:translateY(-1px); }
-    .quiz-nav { display:flex; justify-content:flex-end; margin-top:20px; }
-    .quiz-nav button:disabled { opacity:.45; cursor:not-allowed; }
-    .quiz-input { width:100%; border:1px solid #e8c5d3; border-radius:14px; padding:14px; background:#fffafb; color:#684653; font:inherit; resize:vertical; }
-    .quiz-reply { margin-top:18px; border-left:3px solid #e7a2bd; background:#fff6f9; border-radius:0 14px 14px 0; padding:15px; line-height:1.7; color:#8d5b70; }
-    .envelope { width:min(440px,100%); margin:24px auto 0; border:0; background:transparent; cursor:pointer; display:block; }
-    .envelope-shape { position:relative; height:190px; border-radius:12px; background:linear-gradient(145deg,#f6b9cf,#e68eaf); box-shadow:0 12px 30px #b84e7825; display:grid; place-items:center; color:white; font-size:2.5rem; overflow:hidden; }
-    .envelope-shape:before { content:""; position:absolute; inset:0; background:linear-gradient(35deg,transparent 49%,#f9d3e0 50%) left bottom/50% 100% no-repeat,linear-gradient(-35deg,transparent 49%,#f9d3e0 50%) right bottom/50% 100% no-repeat; opacity:.8; }
-    .envelope-shape span { position:relative; z-index:1; }
-    .secret-letter { display:none; text-align:left; margin-top:20px; animation:fadeIn .6s ease both; }
-    .secret-letter.show { display:block; }
-    @keyframes fadeIn { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:none} }
-
-    .music {
-      position: fixed; right: 16px; bottom: 16px; z-index: 5; border: 1px solid white;
-      background: #fffafc; color: #b6537b; border-radius: 999px; padding: 11px 15px;
-      box-shadow: 0 5px 20px #9e567522; cursor: pointer; font: 12px Arial,sans-serif;
+    .final h2 {
+      font-size: clamp(2.2rem, 7vw, 4rem);
+      color: #b6537b;
+      font-weight: 500;
+      margin: 12px 0;
     }
-    .confetti { position: fixed; top: -12px; z-index: 10; pointer-events: none; animation: fall 3.5s linear forwards; }
-    @keyframes fall { to { transform: translateY(110vh) rotate(650deg); opacity: 0; } }
+
+    .heart {
+      color: #d66b92;
+      font-size: 1.7rem;
+      animation: beat 1.4s ease-in-out infinite;
+      display: inline-block;
+    }
+
+    @keyframes beat {
+      50% { transform: scale(1.2); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 15px 40px;
+      color: #b28b99;
+      font: 12px Arial,sans-serif;
+    }
+
+    .quiz-wrap {
+      width: min(720px,100%);
+      margin: auto;
+    }
+
+    .quiz-card {
+      background: rgba(255,255,255,.86);
+      border: 1px solid #fff;
+      border-radius: 26px;
+      padding: clamp(22px,5vw,38px);
+      box-shadow: 0 14px 40px #b84e7817;
+    }
+
+    .quiz-progress {
+      height: 7px;
+      background: #f8dce7;
+      border-radius: 99px;
+      overflow: hidden;
+      margin: 14px 0 24px;
+    }
+
+    .quiz-progress span {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg,#efabc5,#bf6389);
+      transition: width .3s;
+    }
+
+    .quiz-question {
+      color: #a94e75;
+      font-size: clamp(1.35rem,4vw,1.8rem);
+      line-height: 1.35;
+      margin: 8px 0 20px;
+    }
+
+    .quiz-options {
+      display: grid;
+      gap: 10px;
+    }
+
+    .quiz-option {
+      width: 100%;
+      border: 1px solid #f1cfdd;
+      border-radius: 15px;
+      background: #fff9fb;
+      color: #795365;
+      text-align: left;
+      padding: 14px 16px;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .quiz-option:hover,
+    .quiz-option.selected {
+      background: #fce6ef;
+      border-color: #d98aaa;
+      transform: translateY(-1px);
+    }
+
+    .quiz-nav {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 20px;
+    }
+
+    .quiz-nav button:disabled {
+      opacity: .45;
+      cursor: not-allowed;
+    }
+
+    .quiz-input {
+      width: 100%;
+      border: 1px solid #e8c5d3;
+      border-radius: 14px;
+      padding: 14px;
+      background: #fffafb;
+      color: #684653;
+      font: inherit;
+      resize: vertical;
+    }
+
+    .quiz-reply {
+      margin-top: 18px;
+      border-left: 3px solid #e7a2bd;
+      background: #fff6f9;
+      border-radius: 0 14px 14px 0;
+      padding: 15px;
+      line-height: 1.7;
+      color: #8d5b70;
+    }
+
+    .envelope {
+      width: min(440px,100%);
+      margin: 24px auto 0;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+      display: block;
+    }
+
+    .envelope-shape {
+      position: relative;
+      height: 190px;
+      border-radius: 12px;
+      background: linear-gradient(145deg,#f6b9cf,#e68eaf);
+      box-shadow: 0 12px 30px #b84e7825;
+      display: grid;
+      place-items: center;
+      color: white;
+      font-size: 2.5rem;
+      overflow: hidden;
+    }
+
+    .envelope-shape:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(35deg,transparent 49%,#f9d3e0 50%) left bottom/50% 100% no-repeat,
+        linear-gradient(-35deg,transparent 49%,#f9d3e0 50%) right bottom/50% 100% no-repeat;
+      opacity: .8;
+    }
+
+    .envelope-shape span {
+      position: relative;
+      z-index: 1;
+    }
+
+    .secret-letter {
+      display: none;
+      text-align: left;
+      margin-top: 20px;
+      animation: fadeIn .6s ease both;
+    }
+
+    .secret-letter.show { display: block; }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    .confetti {
+      position: fixed;
+      top: -12px;
+      z-index: 10;
+      pointer-events: none;
+      animation: fall 3.5s linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh) rotate(650deg);
+        opacity: 0;
+      }
+    }
+
     @media (max-width: 650px) {
-      .memory-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .memory-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
       .reasons { grid-template-columns: 1fr; }
       section { padding: 58px 16px; }
     }
   </style>
 </head>
+
 <body>
   <div class="floaties" id="floaties" aria-hidden="true"></div>
+
   <main class="page">
+
+    <!-- HERO -->
     <header class="hero" id="home">
       <div class="hero-card">
-        <div class="eyebrow">a little birthday surprise • 29.12.2026</div>
+        <div class="eyebrow">
+          a little birthday surprise • 29.12.2026
+        </div>
+
         <h1>For <span class="script">Naorin</span></h1>
-        <p>Ada sesuatu kecil yang aku siapkan khusus untuk kamu. Buka pelan-pelan, ya, mamih. ♡</p>
-        <button class="pill" onclick="openGift()">Open your little gift ♡</button>
+
+        <p>
+          Ada sesuatu kecil yang aku siapkan khusus untuk kamu.
+          Buka pelan-pelan, ya, mamih. ♡
+        </p>
+
+        <button class="pill" onclick="openGift()">
+          Open your little gift ♡
+        </button>
+
         <div class="tiny">made with love, just for you</div>
       </div>
     </header>
 
+    <!-- BIRTHDAY LETTER -->
     <section id="letter">
       <div class="section-inner">
         <h2 class="section-title">Happy Birthday, Sayang</h2>
-        <p class="sub">Untuk Naorin Zahira Akeni — orang yang hari ini punya alasan lebih banyak untuk dirayakan.</p>
+
+        <p class="sub">
+          Untuk Naorin Zahira Akeni — orang yang hari ini punya
+          alasan lebih banyak untuk dirayakan.
+        </p>
+
         <article class="note">
           <p>Selamat ulang tahun, mamihku, Naorin Zahira Akeni. ♡</p>
-          <p>Aku berharap hari ini dipenuhi hal-hal baik, senyum yang tulus, dan kebahagiaan yang datang dari arah yang tidak kamu sangka. Semoga di umur yang baru ini, semua hal yang sedang kamu perjuangkan perlahan menemukan jalannya. Semoga kamu selalu diberi kesehatan, ketenangan, keberanian, dan banyak alasan untuk tersenyum.</p>
-          <p>Nggak terasa ya, kita sudah melewati lebih dari satu tahun bersama. Ada banyak cerita yang tersimpan: momen saat kita bisa bertemu, obrolan panjang lewat chat, candaan sederhana, sampai hal-hal kecil yang mungkin terlihat biasa bagi orang lain, tapi berarti buat kita. Terima kasih sudah menjadi bagian dari hari-hariku dan sudah menciptakan begitu banyak kenangan indah bersama.</p>
-          <p>Aku mungkin nggak selalu bisa merangkai kata dengan sempurna. Tapi aku ingin kamu tahu kalau kehadiranmu sangat berarti. Aku berharap kita bisa terus belajar memahami satu sama lain, saling mendukung, dan menambah lebih banyak cerita baik ke depannya. Nggak harus selalu sempurna; yang penting kita sama-sama mau menjaga dan menghargai apa yang kita punya.</p>
-          <p>Hari ini, izinkan aku merayakan kamu — bukan cuma karena ini hari ulang tahunmu, tapi juga karena kamu adalah kamu. Tetap jadi Naorin yang punya caranya sendiri untuk membuat dunia terasa lebih hangat.</p>
-          <p>Selamat bertambah usia, sayang. Semoga hal-hal baik selalu menemukan jalannya menuju kamu. I’m always cheering for you. ♡</p>
-          <div class="signature">with all my affection,<br>Faisal ♡</div>
+
+          <p>
+            Aku berharap hari ini dipenuhi hal-hal baik, senyum yang tulus,
+            dan kebahagiaan yang datang dari arah yang tidak kamu sangka.
+            Semoga di umur yang baru ini, semua hal yang sedang kamu
+            perjuangkan perlahan menemukan jalannya. Semoga kamu selalu
+            diberi kesehatan, ketenangan, keberanian, dan banyak alasan
+            untuk tersenyum.
+          </p>
+
+          <p>
+            Nggak terasa ya, kita sudah melewati lebih dari satu tahun
+            bersama. Ada banyak cerita yang tersimpan: momen saat kita
+            bisa bertemu, obrolan panjang lewat chat, candaan sederhana,
+            sampai hal-hal kecil yang mungkin terlihat biasa bagi orang
+            lain, tapi berarti buat kita. Terima kasih sudah menjadi
+            bagian dari hari-hariku dan sudah menciptakan begitu banyak
+            kenangan indah bersama.
+          </p>
+
+          <p>
+            Aku mungkin nggak selalu bisa merangkai kata dengan sempurna.
+            Tapi aku ingin kamu tahu kalau kehadiranmu sangat berarti.
+            Aku berharap kita bisa terus belajar memahami satu sama lain,
+            saling mendukung, dan menambah lebih banyak cerita baik
+            ke depannya. Nggak harus selalu sempurna; yang penting kita
+            sama-sama mau menjaga dan menghargai apa yang kita punya.
+          </p>
+
+          <p>
+            Hari ini, izinkan aku merayakan kamu — bukan cuma karena ini
+            hari ulang tahunmu, tapi juga karena kamu adalah kamu.
+            Tetap jadi Naorin yang punya caranya sendiri untuk membuat
+            dunia terasa lebih hangat.
+          </p>
+
+          <p>
+            Selamat bertambah usia, sayang. Semoga hal-hal baik selalu
+            menemukan jalannya menuju kamu. I’m always cheering for you. ♡
+          </p>
+
+          <div class="signature">
+            with all my affection,<br>
+            Faisal ♡
+          </div>
         </article>
       </div>
     </section>
 
+    <!-- MEMORIES -->
     <section id="memories">
       <div class="section-inner">
         <h2 class="section-title">Our Little Memories</h2>
-        <p class="sub">Beberapa potongan cerita kita. Ganti kotak-kotak ini dengan foto favorit kalian.</p>
+
+        <p class="sub">
+          Beberapa potongan cerita kita. Ganti kotak-kotak ini
+          dengan foto favorit kalian.
+        </p>
+
         <div class="memory-grid">
-          <div class="memory" style="--tilt:-2deg"><img src="foto1.jpg" alt="Foto kenangan Naorin 1"><p>your lovely smile ♡</p></div>
-          <div class="memory" style="--tilt:2deg"><img src="foto2.jpg" alt="Foto kenangan Naorin 2"><p>a little moment to keep</p></div>
-          <div class="memory" style="--tilt:-1deg"><img src="foto3.jpg" alt="Foto kenangan Naorin 3"><p>one of my favorites</p></div>
-          <div class="memory" style="--tilt:2deg"><img src="foto4.jpg" alt="Foto kenangan Naorin 4"><p>sweet little memory</p></div>
-          <div class="memory" style="--tilt:-2deg"><img src="foto5.jpg" alt="Foto kenangan Naorin 5"><p>another reason to smile</p></div>
-          <div class="memory" style="--tilt:1deg"><img src="foto6.jpg" alt="Foto kenangan Naorin 6"><p>keepsake forever ♡</p></div>
-          <div class="memory" style="--tilt:-1deg"><img src="foto7.jpg" alt="Foto kenangan Naorin 7"><p>and many more to come</p></div>
+          <div class="memory" style="--tilt:-2deg">
+            <img src="foto1.jpg" alt="Foto kenangan Naorin 1">
+            <p>your lovely smile ♡</p>
+          </div>
+
+          <div class="memory" style="--tilt:2deg">
+            <img src="foto2.jpg" alt="Foto kenangan Naorin 2">
+            <p>a little moment to keep</p>
+          </div>
+
+          <div class="memory" style="--tilt:-1deg">
+            <img src="foto3.jpg" alt="Foto kenangan Naorin 3">
+            <p>one of my favorites</p>
+          </div>
+
+          <div class="memory" style="--tilt:2deg">
+            <img src="foto4.jpg" alt="Foto kenangan Naorin 4">
+            <p>sweet little memory</p>
+          </div>
+
+          <div class="memory" style="--tilt:-2deg">
+            <img src="foto5.jpg" alt="Foto kenangan Naorin 5">
+            <p>another reason to smile</p>
+          </div>
+
+          <div class="memory" style="--tilt:1deg">
+            <img src="foto6.jpg" alt="Foto kenangan Naorin 6">
+            <p>keepsake forever ♡</p>
+          </div>
+
+          <div class="memory" style="--tilt:-1deg">
+            <img src="foto7.jpg" alt="Foto kenangan Naorin 7">
+            <p>and many more to come</p>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- REASONS -->
     <section id="reasons">
       <div class="section-inner">
         <h2 class="section-title">A Few Little Things</h2>
-        <p class="sub">Hal-hal sederhana yang membuat kamu begitu berarti.</p>
+
+        <p class="sub">
+          Hal-hal sederhana yang membuat kamu begitu berarti.
+        </p>
+
         <div class="reasons">
-          <div class="reason"><b>♡ Cara kamu hadir</b>Kehadiranmu bisa membuat hari biasa terasa punya cerita.</div>
-          <div class="reason"><b>♡ Cerita kita</b>Dari pertemuan sampai obrolan lewat chat, semuanya punya tempat tersendiri di ingatan.</div>
-          <div class="reason"><b>♡ Hal-hal kecil</b>Candaan, perhatian, dan momen sederhana yang sering kali justru paling dirindukan.</div>
-          <div class="reason"><b>♡ Kamu yang terus bertumbuh</b>Aku berharap bisa terus melihatmu mengejar hal-hal yang kamu impikan.</div>
+          <div class="reason">
+            <b>♡ Cara kamu hadir</b>
+            Kehadiranmu bisa membuat hari biasa terasa punya cerita.
+          </div>
+
+          <div class="reason">
+            <b>♡ Cerita kita</b>
+            Dari pertemuan sampai obrolan lewat chat,
+            semuanya punya tempat tersendiri di ingatan.
+          </div>
+
+          <div class="reason">
+            <b>♡ Hal-hal kecil</b>
+            Candaan, perhatian, dan momen sederhana yang sering kali
+            justru paling dirindukan.
+          </div>
+
+          <div class="reason">
+            <b>♡ Kamu yang terus bertumbuh</b>
+            Aku berharap bisa terus melihatmu mengejar
+            hal-hal yang kamu impikan.
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- OUR SONG: XXL - LANY -->
+    <section id="music">
+      <div class="section-inner">
+        <h2 class="section-title">Our Song ♡</h2>
 
+        <p class="sub">
+          Satu lagu untuk menemani kejutan kecil ini.
+        </p>
+
+        <div class="music-box">
+          <p>♡ XXL — LANY ♡</p>
+
+          <iframe
+            src="https://open.spotify.com/embed/track/3l1grOhgJQG4E1E2MjfHWG?utm_source=generator"
+            width="100%"
+            height="152"
+            frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+            title="XXL by LANY on Spotify">
+          </iframe>
+
+          <p class="music-caption">
+            A little song for you, Naorin ♡
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
     <section id="questions">
       <div class="quiz-wrap">
         <h2 class="section-title">A Little Question For You</h2>
-        <p class="sub">Sekarang giliran mamih! Jawab pertanyaan kecil dari aku, ya. Nggak ada jawaban salah — ini cuma cara kita mengingat hal-hal manis. ♡</p>
+
+        <p class="sub">
+          Sekarang giliran mamih! Jawab pertanyaan kecil dari aku, ya.
+          Nggak ada jawaban salah — ini cuma cara kita mengingat
+          hal-hal manis. ♡
+        </p>
+
         <div class="quiz-card" id="quizCard">
-          <div class="eyebrow" id="quizCount">question 1 • just for you</div>
-          <div class="quiz-progress"><span id="quizBar"></span></div>
-          <h3 class="quiz-question" id="quizQuestion">Kalau kita bisa ketemu sekarang, kamu paling pengen ngapain?</h3>
+          <div class="eyebrow" id="quizCount">
+            question 1 • just for you
+          </div>
+
+          <div class="quiz-progress">
+            <span id="quizBar"></span>
+          </div>
+
+          <h3 class="quiz-question" id="quizQuestion">
+            Kalau kita bisa ketemu sekarang, kamu paling pengen ngapain?
+          </h3>
+
           <div class="quiz-options" id="quizOptions"></div>
           <div id="quizExtra"></div>
-          <div class="quiz-nav"><button class="pill" id="quizNext" disabled onclick="nextQuestion()">Next ♡</button></div>
+
+          <div class="quiz-nav">
+            <button
+              class="pill"
+              id="quizNext"
+              disabled
+              onclick="nextQuestion()">
+              Next ♡
+            </button>
+          </div>
         </div>
-        <div id="quizFinish" class="quiz-card" style="display:none;text-align:center;margin-top:18px">
+
+        <!-- QUIZ FINISH -->
+        <div
+          id="quizFinish"
+          class="quiz-card"
+          style="display:none;text-align:center;margin-top:18px">
+
           <div class="eyebrow">you did it, mamih!</div>
-          <h3 class="section-title" style="font-size:2.2rem;margin-top:12px">Makasih sudah jawab ♡</h3>
-          <p style="line-height:1.8;color:#987785">Jawabanmu sudah jadi bagian kecil dari halaman kenangan kita. Sekarang ada satu amplop terakhir buat kamu.</p>
-          <button class="envelope" onclick="openSecret()" aria-label="Buka surat rahasia">
-            <div class="envelope-shape"><span>♡</span></div>
-            <p style="color:#b6537b;font-style:italic">Tap to open your secret letter</p>
+
+          <h3
+            class="section-title"
+            style="font-size:2.2rem;margin-top:12px">
+            Makasih sudah jawab ♡
+          </h3>
+
+          <p style="line-height:1.8;color:#987785">
+            Jawabanmu sudah jadi bagian kecil dari halaman kenangan kita.
+            Sekarang ada satu amplop terakhir buat kamu.
+          </p>
+
+          <button
+            class="envelope"
+            onclick="openSecret()"
+            aria-label="Buka surat rahasia">
+
+            <div class="envelope-shape">
+              <span>♡</span>
+            </div>
+
+            <p style="color:#b6537b;font-style:italic">
+              Tap to open your secret letter
+            </p>
           </button>
+
+          <!-- SECRET LETTER -->
           <article class="note secret-letter" id="secretLetter">
             <p>Untuk mamih tersayang,</p>
-            <p>Terima kasih sudah sampai sejauh ini bersamaku. Dari hari-hari yang penuh cerita sampai obrolan sederhana lewat layar, semuanya punya arti. Aku nggak tahu persis seperti apa hari-hari kita nanti, tapi aku berharap kita selalu punya ruang untuk saling mendengar, saling menguatkan, dan tertawa bersama.</p>
-            <p>Kalau suatu hari kamu membaca ini lagi, semoga kamu ingat bahwa kamu pantas mendapatkan banyak hal baik — bukan cuma hari ini, tapi setiap hari. Jangan lupa istirahat saat lelah, bangga pada dirimu sendiri, dan terus kejar hal-hal yang kamu impikan.</p>
-            <p>Selamat ulang tahun sekali lagi, Naorin. Semoga tahun barumu penuh kejutan baik. Terima kasih sudah menjadi bagian dari cerita indahku.</p>
-            <div class="signature">dari Faisal, yang selalu mendoakan hal baik untukmu ♡</div>
+
+            <p>
+              Terima kasih sudah sampai sejauh ini bersamaku.
+              Dari hari-hari yang penuh cerita sampai obrolan sederhana
+              lewat layar, semuanya punya arti. Aku nggak tahu persis
+              seperti apa hari-hari kita nanti, tapi aku berharap kita
+              selalu punya ruang untuk saling mendengar, saling
+              menguatkan, dan tertawa bersama.
+            </p>
+
+            <p>
+              Kalau suatu hari kamu membaca ini lagi, semoga kamu ingat
+              bahwa kamu pantas mendapatkan banyak hal baik — bukan cuma
+              hari ini, tapi setiap hari. Jangan lupa istirahat saat
+              lelah, bangga pada dirimu sendiri, dan terus kejar
+              hal-hal yang kamu impikan.
+            </p>
+
+            <p>
+              Selamat ulang tahun sekali lagi, Naorin.
+              Semoga tahun barumu penuh kejutan baik.
+              Terima kasih sudah menjadi bagian dari cerita indahku.
+            </p>
+
+            <div class="signature">
+              dari Faisal, yang selalu mendoakan hal baik untukmu ♡
+            </div>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- FINAL -->
     <section>
       <div class="section-inner">
         <div class="final">
           <div class="eyebrow">one last thing, mamih</div>
+
           <h2>You're so loved.</h2>
+
           <p style="max-width:530px;margin:0 auto 24px;line-height:1.9;color:#8f6373">
-            Semoga halaman kecil ini bisa jadi pengingat bahwa ada banyak hal indah yang layak kamu rayakan. Terima kasih sudah menjadi bagian dari cerita ini.
+            Semoga halaman kecil ini bisa jadi pengingat bahwa ada banyak
+            hal indah yang layak kamu rayakan. Terima kasih sudah menjadi
+            bagian dari cerita ini.
           </p>
+
           <span class="heart">♥</span>
-          <p style="margin:12px 0 24px;color:#a86a82">Happy birthday, Naorin Zahira Akeni!</p>
-          <button class="pill" onclick="celebrate()">Tap for a little more love ♡</button>
-          <p id="surprise" style="min-height:28px;color:#ad5479;margin:22px 0 0;font-style:italic"></p>
+
+          <p style="margin:12px 0 24px;color:#a86a82">
+            Happy birthday, Naorin Zahira Akeni!
+          </p>
+
+          <button class="pill" onclick="celebrate()">
+            Tap for a little more love ♡
+          </button>
+
+          <p
+            id="surprise"
+            style="min-height:28px;color:#ad5479;margin:22px 0 0;font-style:italic">
+          </p>
         </div>
       </div>
     </section>
-    <footer>crafted with care • 29 December 2026 • for Naorin ♡</footer>
+
+    <footer>
+      crafted with care • 29 December 2026 • for Naorin ♡
+    </footer>
+
   </main>
 
-  <audio id="bgMusic" loop>
-    <source src="assets/music.mp3" type="audio/mpeg">
-  </audio>
-  <button class="music" id="musicBtn" onclick="toggleMusic()">♫ Play music</button>
-
   <script>
-
     const quizData = [
-      {q:"Kalau kita bisa ketemu sekarang, kamu paling pengen ngapain?", opts:["Jalan berdua sambil cerita ♡","Makan sesuatu yang kita suka","Duduk bareng tanpa buru-buru","Semuanya, yang penting bareng kamu"]},
-      {q:"Kalau mengingat perjalanan kita, momen apa yang paling kamu simpan?", opts:["Waktu pertama kali ketemu","Obrolan panjang sampai lupa waktu","Candaan receh kita","Semua momen punya ceritanya sendiri"]},
-      {q:"Kalau lagi kangen, hal kecil apa yang paling kamu cari?", opts:["Pesan sederhana darimu","Cerita random sepanjang hari","Waktu buat ngobrol","Pokoknya kabar darimu ♡"]},
-      {q:"Menurut mamih, siapa yang paling sayang sama mamih?", opts:["Faisal dong!","Mamih sendiri juga harus sayang diri sendiri ♡","Kita saling sayang","Rahasiaaa hehe"]},
-      {q:"Satu hal apa yang pengen kamu lakukan bareng ke depannya?", opts:["Bikin lebih banyak kenangan","Saling dukung cita-cita","Ketemu dan ngobrol lebih banyak","Pelan-pelan wujudkan semuanya"]},
-      {q:"Sekarang jawab pakai kata-katamu sendiri: apa satu pesan buat kita di masa depan?", typed:true}
+      {
+        q: "Kalau kita bisa ketemu sekarang, kamu paling pengen ngapain?",
+        opts: [
+          "Jalan berdua sambil cerita ♡",
+          "Makan sesuatu yang kita suka",
+          "Duduk bareng tanpa buru-buru",
+          "Semuanya, yang penting bareng kamu"
+        ]
+      },
+      {
+        q: "Kalau mengingat perjalanan kita, momen apa yang paling kamu simpan?",
+        opts: [
+          "Waktu pertama kali ketemu",
+          "Obrolan panjang sampai lupa waktu",
+          "Candaan receh kita",
+          "Semua momen punya ceritanya sendiri"
+        ]
+      },
+      {
+        q: "Kalau lagi kangen, hal kecil apa yang paling kamu cari?",
+        opts: [
+          "Pesan sederhana darimu",
+          "Cerita random sepanjang hari",
+          "Waktu buat ngobrol",
+          "Pokoknya kabar darimu ♡"
+        ]
+      },
+      {
+        q: "Menurut mamih, siapa yang paling sayang sama mamih?",
+        opts: [
+          "Faisal dong!",
+          "Mamih sendiri juga harus sayang diri sendiri ♡",
+          "Kita saling sayang",
+          "Rahasiaaa hehe"
+        ]
+      },
+      {
+        q: "Satu hal apa yang pengen kamu lakukan bareng ke depannya?",
+        opts: [
+          "Bikin lebih banyak kenangan",
+          "Saling dukung cita-cita",
+          "Ketemu dan ngobrol lebih banyak",
+          "Pelan-pelan wujudkan semuanya"
+        ]
+      },
+      {
+        q: "Sekarang jawab pakai kata-katamu sendiri: apa satu pesan buat kita di masa depan?",
+        typed: true
+      }
     ];
+
     let quizIndex = 0;
     const quizAnswers = [];
     let selectedAnswer = "";
+
     function renderQuestion() {
       const item = quizData[quizIndex];
-      document.getElementById('quizCount').textContent = `question ${quizIndex+1} of ${quizData.length} • just for you`;
-      document.getElementById('quizBar').style.width = `${quizIndex/quizData.length*100}%`;
+
+      document.getElementById('quizCount').textContent =
+        `question ${quizIndex + 1} of ${quizData.length} • just for you`;
+
+      document.getElementById('quizBar').style.width =
+        `${quizIndex / quizData.length * 100}%`;
+
       document.getElementById('quizQuestion').textContent = item.q;
+
       const options = document.getElementById('quizOptions');
       const extra = document.getElementById('quizExtra');
-      options.innerHTML = ''; extra.innerHTML = ''; selectedAnswer = '';
+
+      options.innerHTML = '';
+      extra.innerHTML = '';
+      selectedAnswer = '';
+
       document.getElementById('quizNext').disabled = true;
-      document.getElementById('quizNext').textContent = quizIndex === quizData.length-1 ? 'Finish ♡' : 'Next ♡';
+
+      document.getElementById('quizNext').textContent =
+        quizIndex === quizData.length - 1 ? 'Finish ♡' : 'Next ♡';
+
       if (item.typed) {
         const area = document.createElement('textarea');
-        area.className = 'quiz-input'; area.rows = 4;
+
+        area.className = 'quiz-input';
+        area.rows = 4;
         area.placeholder = 'Tulis pesan kecilmu di sini...';
+
         area.addEventListener('input', () => {
           selectedAnswer = area.value.trim();
           document.getElementById('quizNext').disabled = !selectedAnswer;
         });
+
         extra.appendChild(area);
+
       } else {
         item.opts.forEach(answer => {
           const btn = document.createElement('button');
-          btn.className = 'quiz-option'; btn.type = 'button'; btn.textContent = answer;
+
+          btn.className = 'quiz-option';
+          btn.type = 'button';
+          btn.textContent = answer;
+
           btn.addEventListener('click', () => {
             selectedAnswer = answer;
-            [...options.children].forEach(el => el.classList.remove('selected'));
+
+            [...options.children].forEach(el =>
+              el.classList.remove('selected')
+            );
+
             btn.classList.add('selected');
+
             document.getElementById('quizNext').disabled = false;
           });
+
           options.appendChild(btn);
         });
       }
     }
+
     function nextQuestion() {
       if (!selectedAnswer) return;
+
       quizAnswers[quizIndex] = selectedAnswer;
-      if (quizIndex < quizData.length-1) { quizIndex++; renderQuestion(); }
-      else {
+
+      if (quizIndex < quizData.length - 1) {
+        quizIndex++;
+        renderQuestion();
+
+      } else {
         document.getElementById('quizCard').style.display = 'none';
         document.getElementById('quizFinish').style.display = 'block';
         document.getElementById('quizBar').style.width = '100%';
       }
     }
+
     function openSecret() {
       const letter = document.getElementById('secretLetter');
+
       letter.classList.add('show');
-      letter.scrollIntoView({behavior:'smooth',block:'center'});
-      for (let i=0;i<24;i++) setTimeout(makeConfetti,i*45);
+
+      letter.scrollIntoView({
+        behavior: 'smooth',
+        block: 'center'
+      });
+
+      for (let i = 0; i < 24; i++) {
+        setTimeout(makeConfetti, i * 45);
+      }
     }
+
     renderQuestion();
 
+    // FLOATING DECORATIONS
     const floaties = document.getElementById('floaties');
+
     for (let i = 0; i < 22; i++) {
       const s = document.createElement('span');
+
       s.textContent = ['♡','✧','✿'][i % 3];
       s.style.left = (Math.random() * 100) + '%';
       s.style.animationDuration = (12 + Math.random() * 15) + 's';
       s.style.animationDelay = (-Math.random() * 20) + 's';
       s.style.fontSize = (12 + Math.random() * 20) + 'px';
+
       floaties.appendChild(s);
     }
+
+    // OPEN GIFT
     function openGift() {
-      document.getElementById('letter').scrollIntoView({behavior:'smooth'});
-      for (let i=0;i<35;i++) makeConfetti();
+      document.getElementById('letter').scrollIntoView({
+        behavior: 'smooth'
+      });
+
+      for (let i = 0; i < 35; i++) {
+        makeConfetti();
+      }
     }
+
+    // CONFETTI
     function makeConfetti() {
       const el = document.createElement('span');
+
       el.className = 'confetti';
-      el.textContent = ['♡','✦','✿','♥'][Math.floor(Math.random()*4)];
-      el.style.left = Math.random()*100+'vw';
-      el.style.color = ['#e58bad','#c77aa0','#f0b7ca','#bd8ac0'][Math.floor(Math.random()*4)];
-      el.style.fontSize = (12+Math.random()*20)+'px';
-      el.style.animationDuration = (2.5+Math.random()*2)+'s';
+      el.textContent = ['♡','✦','✿','♥'][
+        Math.floor(Math.random() * 4)
+      ];
+
+      el.style.left = Math.random() * 100 + 'vw';
+
+      el.style.color = [
+        '#e58bad',
+        '#c77aa0',
+        '#f0b7ca',
+        '#bd8ac0'
+      ][Math.floor(Math.random() * 4)];
+
+      el.style.fontSize = (12 + Math.random() * 20) + 'px';
+      el.style.animationDuration = (2.5 + Math.random() * 2) + 's';
+
       document.body.appendChild(el);
-      setTimeout(()=>el.remove(),5000);
+
+      setTimeout(() => el.remove(), 5000);
     }
+
+    // FINAL SURPRISE
     function celebrate() {
-      document.getElementById('surprise').textContent = 'Satu tahun lebih, dan semoga masih banyak cerita indah yang menunggu kita. I’m cheering for you, always. ♡';
-      for (let i=0;i<55;i++) setTimeout(makeConfetti, i*35);
-    }
-    const music = document.getElementById('bgMusic');
-    const musicBtn = document.getElementById('musicBtn');
-    async function toggleMusic() {
-      if (music.paused) {
-        try { await music.play(); musicBtn.textContent = '♫ Pause music'; }
-        catch(e) { musicBtn.textContent = '♫ Add assets/music.mp3'; }
-      } else { music.pause(); musicBtn.textContent = '♫ Play music'; }
+      document.getElementById('surprise').textContent =
+        'Satu tahun lebih, dan semoga masih banyak cerita indah yang menunggu kita. I’m cheering for you, always. ♡';
+
+      for (let i = 0; i < 55; i++) {
+        setTimeout(makeConfetti, i * 35);
+      }
     }
   </script>
 </body>
 </html>
+      
